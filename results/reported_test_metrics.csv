@@ -1,0 +1,4 @@
+model,products,ROUGE-1 F1,ROUGE-L F1,BLEU-4,metadata term recall %,repetition %,mean words,unmatched number flag %
+pretrained,521,5.99,4.96,0.0,7.35,0.0,9.29,2.69
+image_only,521,14.35,8.87,0.53,12.4,0.93,87.1,50.29
+metadata,521,21.74,13.81,1.49,41.26,0.53,76.76,38.39

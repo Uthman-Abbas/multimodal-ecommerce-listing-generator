@@ -1,0 +1,20 @@
+{
+  "provenance": "Stored outputs of submitted Listing_Generator_v2.ipynb; not recomputed during repository preparation.",
+  "test_metadata_minus_image_only_rouge_l": {
+    "products": 521,
+    "mean_difference": 4.935478297867347,
+    "bootstrap_95_ci": [
+      4.29412442002937,
+      5.586959480698788
+    ]
+  },
+  "validation_real_minus_blank_image_rouge_l": {
+    "products": 100,
+    "mean_difference": 1.407013854023247,
+    "bootstrap_95_ci": [
+      0.4968493994067826,
+      2.3647560467307724
+    ]
+  },
+  "human_review": "Two reviewers, ten distinct products, incomplete criterion ratings. All reported paired confidence intervals include zero. No clear human quality gain established."
+}
